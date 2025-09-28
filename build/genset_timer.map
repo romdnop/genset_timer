@@ -1,0 +1,54 @@
+MPLINK 4.49, Linker
+Linker Map File - Created Sun Sep 28 12:39:37 2025
+
+                                 Section Info
+                  Section       Type    Address   Location Size(Bytes)
+                ---------  ---------  ---------  ---------  ---------
+                   .org_0       code   0x000000    program   0x000002
+                   .cinit    romdata   0x000001    program   0x000004
+                   .org_1       code   0x000004    program   0x0000b0
+.config_2007_GENSET_TIMER_V1_PIC12F629.O       code   0x002007    program   0x000002
+
+
+
+                              Program Memory Usage 
+                               Start         End      
+                           ---------   ---------      
+                            0x000000    0x000002      
+                            0x000004    0x00005b      
+                            0x002007    0x002007      
+            92 out of 1158 program addresses used, program memory utilization is 7%
+
+
+
+                              Symbols - Sorted by Name
+                     Name    Address   Location    Storage File                     
+                ---------  ---------  ---------  --------- ---------                
+                      ISR   0x000059    program     static G:\genset_timer_fw\genset_timer_v1_pic12f629.asm
+      check_relay_timeout   0x000045    program     static G:\genset_timer_fw\genset_timer_v1_pic12f629.asm
+                check_tb1   0x00004d    program     static G:\genset_timer_fw\genset_timer_v1_pic12f629.asm
+                    fault   0x000056    program     static G:\genset_timer_fw\genset_timer_v1_pic12f629.asm
+                gpio_init   0x000011    program     static G:\genset_timer_fw\genset_timer_v1_pic12f629.asm
+                     main   0x00002f    program     static G:\genset_timer_fw\genset_timer_v1_pic12f629.asm
+              period_1sec   0x00003a    program     static G:\genset_timer_fw\genset_timer_v1_pic12f629.asm
+                    start   0x00000d    program     static G:\genset_timer_fw\genset_timer_v1_pic12f629.asm
+                tb1_is_on   0x000053    program     static G:\genset_timer_fw\genset_timer_v1_pic12f629.asm
+               timer_init   0x000027    program     static G:\genset_timer_fw\genset_timer_v1_pic12f629.asm
+
+
+
+                              Symbols - Sorted by Address
+                     Name    Address   Location    Storage File                     
+                ---------  ---------  ---------  --------- ---------                
+                    start   0x00000d    program     static G:\genset_timer_fw\genset_timer_v1_pic12f629.asm
+                gpio_init   0x000011    program     static G:\genset_timer_fw\genset_timer_v1_pic12f629.asm
+               timer_init   0x000027    program     static G:\genset_timer_fw\genset_timer_v1_pic12f629.asm
+                     main   0x00002f    program     static G:\genset_timer_fw\genset_timer_v1_pic12f629.asm
+              period_1sec   0x00003a    program     static G:\genset_timer_fw\genset_timer_v1_pic12f629.asm
+      check_relay_timeout   0x000045    program     static G:\genset_timer_fw\genset_timer_v1_pic12f629.asm
+                check_tb1   0x00004d    program     static G:\genset_timer_fw\genset_timer_v1_pic12f629.asm
+                tb1_is_on   0x000053    program     static G:\genset_timer_fw\genset_timer_v1_pic12f629.asm
+                    fault   0x000056    program     static G:\genset_timer_fw\genset_timer_v1_pic12f629.asm
+                      ISR   0x000059    program     static G:\genset_timer_fw\genset_timer_v1_pic12f629.asm
+
+
